@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400&family=Playfair+Display:ital,wght@0,400;1,700&display=swap');
+
+@theme {
+  /* This tells Tailwind v4 about your custom Lab colors */
+  --color-background: #050505;
+  --color-surface: #111111;
+  --color-ghost: #F5F5F7;
+  --color-substrate: #10b981;
+  --color-structural: #3b82f6;
+  --color-intentional: #a855f7;
+
+  /* This tells Tailwind v4 about your fonts */
+  --font-display: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  body {
+    /* Now these variables exist! */
+    @apply bg-background text-ghost antialiased;
+    margin: 0;
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+  }
+
+  .scanline {
+    background: linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0) 50%,
+      rgba(255, 255, 255, 0.03) 50%
+    );
+    background-size: 100% 4px;
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    opacity: 0.6;
+  }
+
+  .specimen-card {
+    @apply relative overflow-hidden border border-white/5 bg-surface/30 backdrop-blur-sm transition-all duration-500;
+  }
+
+  .specimen-card:hover {
+    @apply border-substrate/30 bg-surface/50;
+  }
+}

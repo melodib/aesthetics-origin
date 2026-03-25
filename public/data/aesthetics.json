@@ -1,0 +1,376 @@
+[
+  {
+    "id": "quiet-luxury-dark-romantic",
+    "name": "Quiet Luxury Dark Romantic",
+    "phylum": "additive",
+    "class": "symbolic",
+    "order": "status_luxe",
+    "summary": "Understated luxury meets dark romanticism — rich fabrics, muted palettes, and intellectual layering. Rejects trend-chasing for timeless depth.",
+    "era": "2020s",
+    "status": "active",
+    "related": ["dark-academia", "old-money", "quiet-luxury"],
+    "origins": {
+      "physical": { "material": 0.9, "environment": 0.2, "technology": 0.1, "biology": 0.6, "function": 0.3 },
+      "systemic": { "social_structure": 0.9, "economic_system": 0.8, "information_system": 0.2 },
+      "cognitive": { "resistance": 0.7, "nostalgia": 0.8, "identity": 0.9, "spirituality": 0.6, "eros": 0.4, "play": 0.1, "escape": 0.5 }
+    },
+    "tags": ["monochrome", "layered", "texture-driven", "muted"]
+  },
+  {
+    "id": "cyberpunk",
+    "name": "Cyberpunk",
+    "phylum": "synthetic",
+    "class": "mechanical",
+    "order": "dystopian_tech",
+    "summary": "High tech, low life. Neon-lit, tech-augmented, and corporate-dystopian.",
+    "era": "1980s",
+    "status": "active",
+    "related": ["y2k-futurism", "darkwear", "e-girl-boy"],
+    "origins": {
+      "physical": { "material": 0.5, "environment": 0.1, "technology": 0.9, "biology": 0.4, "function": 0.7 },
+      "systemic": { "social_structure": 0.8, "economic_system": 0.9, "information_system": 0.8 },
+      "cognitive": { "resistance": 0.9, "nostalgia": 0.1, "identity": 0.7, "spirituality": 0.1, "eros": 0.3, "play": 0.2, "escape": 0.8 }
+    },
+    "tags": ["neon", "black", "chrome", "urban"]
+  },
+  {
+    "id": "cottagecore",
+    "name": "Cottagecore",
+    "phylum": "additive",
+    "class": "narrative",
+    "order": "pastoral",
+    "summary": "Idealized rural domesticity — linen, wildflowers, and handcraft. A digital-era longing for pre-industrial simplicity.",
+    "era": "2018–2020",
+    "status": "active",
+    "related": ["bohemian", "grunge"],
+    "origins": {
+      "physical": { "material": 0.8, "environment": 0.9, "technology": 0.1, "biology": 0.3, "function": 0.7 },
+      "systemic": { "social_structure": 0.2, "economic_system": 0.4, "information_system": 0.8 },
+      "cognitive": { "resistance": 0.2, "nostalgia": 0.9, "identity": 0.8, "spirituality": 0.3, "eros": 0.2, "play": 0.7, "escape": 0.9 }
+    },
+    "tags": ["floral", "earth-tones", "handmade", "soft"]
+  },
+  {
+    "id": "dark-academia",
+    "name": "Dark Academia",
+    "phylum": "additive",
+    "class": "narrative",
+    "order": "scholastic",
+    "summary": "Centered on higher education, writing, and the arts; a romanticization of 19th-century private school styles and classic literature.",
+    "era": "2010s–present",
+    "status": "active",
+    "related": ["quiet-luxury-dark-romantic", "steampunk", "old-money"],
+    "origins": {
+      "physical": { "material": 0.9, "environment": 0.7, "technology": 0.1, "biology": 0.3, "function": 0.2 },
+      "systemic": { "social_structure": 0.8, "economic_system": 0.4, "information_system": 0.7 },
+      "cognitive": { "resistance": 0.2, "nostalgia": 0.9, "identity": 0.8, "spirituality": 0.6, "eros": 0.2, "play": 0.1, "escape": 0.8 }
+    },
+    "tags": ["brown", "tweed", "books", "autumn", "layered"]
+  },
+  {
+    "id": "gorpcore",
+    "name": "Gorpcore",
+    "phylum": "functional",
+    "class": "operational",
+    "order": "urban_utility",
+    "summary": "The adoption of high-performance outdoor gear for urban functional wear, prioritizing utility and weather-resistance as a stylistic choice.",
+    "era": "2017–present",
+    "status": "active",
+    "related": ["darkwear", "streetwear-og", "normcore"],
+    "origins": {
+      "physical": { "material": 0.9, "environment": 0.8, "technology": 0.8, "biology": 0.3, "function": 1.0 },
+      "systemic": { "social_structure": 0.7, "economic_system": 0.7, "information_system": 0.8 },
+      "cognitive": { "resistance": 0.2, "nostalgia": 0.1, "identity": 0.8, "spirituality": 0.1, "eros": 0.1, "play": 0.5, "escape": 0.3 }
+    },
+    "tags": ["technical", "layered", "branded", "earth-tones"]
+  },
+  {
+    "id": "quiet-luxury",
+    "name": "Quiet Luxury",
+    "phylum": "reductive",
+    "class": "refinement",
+    "order": "minimalism",
+    "summary": "Understated wealth characterized by high-quality materials and no visible logos. A stealth-wealth systemic marker.",
+    "era": "2020s",
+    "status": "active",
+    "related": ["old-money", "minimalism", "normcore", "quiet-luxury-dark-romantic"],
+    "origins": {
+      "physical": { "material": 1.0, "environment": 0.3, "technology": 0.2, "biology": 0.5, "function": 0.3 },
+      "systemic": { "social_structure": 0.9, "economic_system": 1.0, "information_system": 0.5 },
+      "cognitive": { "resistance": 0.1, "nostalgia": 0.4, "identity": 0.9, "spirituality": 0.2, "eros": 0.3, "play": 0.1, "escape": 0.2 }
+    },
+    "tags": ["neutral", "cashmere", "logoless", "muted", "tailored"]
+  },
+  {
+    "id": "grunge",
+    "name": "Grunge",
+    "phylum": "deconstructive",
+    "class": "disruption",
+    "order": "anti_polish",
+    "summary": "Anti-consumerist movement from the Pacific Northwest. Deliberately unkept, thrifted, and resistant to systemic polish.",
+    "era": "1990s",
+    "status": "dormant",
+    "related": ["indie-sleaze", "cottagecore", "normcore"],
+    "origins": {
+      "physical": { "material": 0.7, "environment": 0.6, "technology": 0.1, "biology": 0.3, "function": 0.4 },
+      "systemic": { "social_structure": 0.7, "economic_system": 0.3, "information_system": 0.6 },
+      "cognitive": { "resistance": 1.0, "nostalgia": 0.2, "identity": 0.8, "spirituality": 0.1, "eros": 0.2, "play": 0.3, "escape": 0.6 }
+    },
+    "tags": ["flannel", "oversized", "thrifted", "worn", "denim"]
+  },
+  {
+    "id": "y2k-futurism",
+    "name": "Y2K Futurism",
+    "phylum": "synthetic",
+    "class": "digital",
+    "order": "optimistic_tech",
+    "summary": "Optimistic tech-obsession. Characterized by silver, translucency, and the hardware of the early internet age.",
+    "era": "1998–2003",
+    "status": "extinct",
+    "related": ["cyberpunk", "space-age", "e-girl-boy"],
+    "origins": {
+      "physical": { "material": 0.7, "environment": 0.1, "technology": 0.9, "biology": 0.3, "function": 0.3 },
+      "systemic": { "social_structure": 0.4, "economic_system": 0.8, "information_system": 0.7 },
+      "cognitive": { "resistance": 0.1, "nostalgia": 0.7, "identity": 0.5, "spirituality": 0.1, "eros": 0.4, "play": 0.8, "escape": 0.6 }
+    },
+    "tags": ["silver", "translucent", "plastic", "digital", "iridescent"]
+  },
+  {
+    "id": "old-money",
+    "name": "Old Money",
+    "phylum": "reductive",
+    "class": "refinement",
+    "order": "heritage",
+    "summary": "Generational wealth aesthetic focused on heritage, equestrian motifs, and preppy systemic structures.",
+    "era": "longitudinal",
+    "status": "active",
+    "related": ["quiet-luxury", "royalcore", "dark-academia"],
+    "origins": {
+      "physical": { "material": 0.9, "environment": 0.6, "technology": 0.1, "biology": 0.4, "function": 0.3 },
+      "systemic": { "social_structure": 1.0, "economic_system": 1.0, "information_system": 0.4 },
+      "cognitive": { "resistance": 0.1, "nostalgia": 0.9, "identity": 0.9, "spirituality": 0.3, "eros": 0.2, "play": 0.1, "escape": 0.3 }
+    },
+    "tags": ["navy", "cream", "equestrian", "heritage", "tailored"]
+  },
+  {
+    "id": "minimalism",
+    "name": "Minimalism",
+    "phylum": "reductive",
+    "class": "refinement",
+    "order": "minimal_geometry",
+    "summary": "Reduction of form to essentials. A cognitive rejection of visual clutter — discipline made visible.",
+    "era": "1990s–present",
+    "status": "active",
+    "related": ["quiet-luxury", "normcore"],
+    "origins": {
+      "physical": { "material": 0.7, "environment": 0.4, "technology": 0.5, "biology": 0.4, "function": 0.7 },
+      "systemic": { "social_structure": 0.5, "economic_system": 0.6, "information_system": 0.6 },
+      "cognitive": { "resistance": 0.6, "nostalgia": 0.1, "identity": 0.5, "spirituality": 0.6, "eros": 0.2, "play": 0.1, "escape": 0.4 }
+    },
+    "tags": ["monochrome", "clean", "geometric", "negative-space"]
+  },
+  {
+    "id": "steampunk",
+    "name": "Steampunk",
+    "phylum": "synthetic",
+    "class": "mechanical",
+    "order": "brass_leather",
+    "summary": "Victorian aesthetics meets steam-powered industrial technology. A narrative-heavy speculative world built from brass and leather.",
+    "era": "1980s–present",
+    "status": "dormant",
+    "related": ["dark-academia", "new-romantic"],
+    "origins": {
+      "physical": { "material": 0.9, "environment": 0.3, "technology": 0.8, "biology": 0.2, "function": 0.5 },
+      "systemic": { "social_structure": 0.4, "economic_system": 0.3, "information_system": 0.6 },
+      "cognitive": { "resistance": 0.4, "nostalgia": 0.9, "identity": 0.6, "spirituality": 0.3, "eros": 0.2, "play": 0.9, "escape": 0.9 }
+    },
+    "tags": ["brass", "leather", "gears", "victorian", "goggles"]
+  },
+  {
+    "id": "sartorial-brutalism",
+    "name": "Sartorial Brutalism",
+    "phylum": "reductive",
+    "class": "refinement",
+    "order": "exposed_construction",
+    "summary": "Raw, exposed construction and heavy silhouettes. Inspired by the architectural movement — concrete logic applied to clothing.",
+    "era": "2010s–present",
+    "status": "active",
+    "related": ["darkwear", "minimalism"],
+    "origins": {
+      "physical": { "material": 0.9, "environment": 0.5, "technology": 0.4, "biology": 0.2, "function": 0.8 },
+      "systemic": { "social_structure": 0.6, "economic_system": 0.5, "information_system": 0.4 },
+      "cognitive": { "resistance": 0.7, "nostalgia": 0.1, "identity": 0.4, "spirituality": 0.2, "eros": 0.1, "play": 0.1, "escape": 0.1 }
+    },
+    "tags": ["concrete", "monochrome", "geometric", "heavy", "raw"]
+  },
+  {
+    "id": "vaporwave",
+    "name": "Vaporwave",
+    "phylum": "synthetic",
+    "class": "digital",
+    "order": "glitch_nostalgia",
+    "summary": "Glitch art, 80s mall culture, and early 3D renders. An ironic take on consumerist systemic failure — nostalgia for a future that never arrived.",
+    "era": "2010–2015",
+    "status": "dormant",
+    "related": ["y2k-futurism", "e-girl-boy"],
+    "origins": {
+      "physical": { "material": 0.2, "environment": 0.1, "technology": 0.9, "biology": 0.1, "function": 0.1 },
+      "systemic": { "social_structure": 0.2, "economic_system": 0.9, "information_system": 0.9 },
+      "cognitive": { "resistance": 0.8, "nostalgia": 0.9, "identity": 0.3, "spirituality": 0.1, "eros": 0.2, "play": 0.8, "escape": 0.9 }
+    },
+    "tags": ["pastel", "glitch", "retro-digital", "pink", "purple", "ironic"]
+  },
+  {
+    "id": "streetwear-og",
+    "name": "90s Streetwear",
+    "phylum": "additive",
+    "class": "symbolic",
+    "order": "maximal_pop",
+    "summary": "Skate, surf, and hip-hop origins. Community-built, graphic-heavy, and rooted in physical urban environments.",
+    "era": "1990s",
+    "status": "dormant",
+    "related": ["gorpcore", "indie-sleaze", "grunge"],
+    "origins": {
+      "physical": { "material": 0.7, "environment": 0.7, "technology": 0.2, "biology": 0.4, "function": 0.5 },
+      "systemic": { "social_structure": 0.9, "economic_system": 0.5, "information_system": 0.6 },
+      "cognitive": { "resistance": 0.7, "nostalgia": 0.3, "identity": 1.0, "spirituality": 0.1, "eros": 0.3, "play": 0.6, "escape": 0.3 }
+    },
+    "tags": ["graphic", "baggy", "logo", "urban", "bold"]
+  },
+  {
+    "id": "darkwear",
+    "name": "Darkwear",
+    "phylum": "functional",
+    "class": "operational",
+    "order": "urban_concealment",
+    "summary": "Urban ninja aesthetic. Monochromatic technical wear focusing on concealment, anonymity, and systemic resistance.",
+    "era": "2015–present",
+    "status": "active",
+    "related": ["cyberpunk", "gorpcore", "sartorial-brutalism"],
+    "origins": {
+      "physical": { "material": 0.9, "environment": 0.4, "technology": 0.9, "biology": 0.3, "function": 0.8 },
+      "systemic": { "social_structure": 0.6, "economic_system": 0.5, "information_system": 0.7 },
+      "cognitive": { "resistance": 0.9, "nostalgia": 0.1, "identity": 0.7, "spirituality": 0.3, "eros": 0.2, "play": 0.1, "escape": 0.7 }
+    },
+    "tags": ["black", "technical", "layered", "urban", "concealed"]
+  },
+  {
+    "id": "normcore",
+    "name": "Normcore",
+    "phylum": "reductive",
+    "class": "refinement",
+    "order": "anti_status",
+    "summary": "Finding liberation in being unremarkable. A cognitive rebellion against the pressure to be 'special.'",
+    "era": "2014–2016",
+    "status": "dormant",
+    "related": ["minimalism", "quiet-luxury", "grunge"],
+    "origins": {
+      "physical": { "material": 0.4, "environment": 0.3, "technology": 0.2, "biology": 0.3, "function": 0.5 },
+      "systemic": { "social_structure": 0.7, "economic_system": 0.6, "information_system": 0.8 },
+      "cognitive": { "resistance": 0.9, "nostalgia": 0.2, "identity": 0.8, "spirituality": 0.1, "eros": 0.1, "play": 0.5, "escape": 0.4 }
+    },
+    "tags": ["generic", "plain", "neutral", "unbranded", "dad-shoe"]
+  },
+  {
+    "id": "bohemian",
+    "name": "Bohemian",
+    "phylum": "additive",
+    "class": "textural",
+    "order": "ethereal_decay",
+    "summary": "Free-spirited, natural fibers, and artisan craft. Rejects industrialization in favour of physical tactility and creative freedom.",
+    "era": "longitudinal",
+    "status": "active",
+    "related": ["cottagecore", "indie-sleaze"],
+    "origins": {
+      "physical": { "material": 1.0, "environment": 0.8, "technology": 0.1, "biology": 0.4, "function": 0.3 },
+      "systemic": { "social_structure": 0.5, "economic_system": 0.2, "information_system": 0.3 },
+      "cognitive": { "resistance": 0.7, "nostalgia": 0.5, "identity": 0.8, "spirituality": 0.7, "eros": 0.5, "play": 0.8, "escape": 0.7 }
+    },
+    "tags": ["flowy", "earth-tones", "handmade", "fringe", "natural"]
+  },
+  {
+    "id": "indie-sleaze",
+    "name": "Indie Sleaze",
+    "phylum": "deconstructive",
+    "class": "disruption",
+    "order": "anti_logic",
+    "summary": "Messy, lo-fi, and hedonistic. Flash photography, party culture, and a deliberate lack of polish.",
+    "era": "2006–2012",
+    "status": "emerging",
+    "related": ["grunge", "bohemian", "new-romantic"],
+    "origins": {
+      "physical": { "material": 0.5, "environment": 0.4, "technology": 0.4, "biology": 0.5, "function": 0.2 },
+      "systemic": { "social_structure": 0.6, "economic_system": 0.4, "information_system": 0.7 },
+      "cognitive": { "resistance": 0.6, "nostalgia": 0.3, "identity": 0.7, "spirituality": 0.1, "eros": 0.8, "play": 0.9, "escape": 0.7 }
+    },
+    "tags": ["messy", "flash", "skinny-jeans", "eyeliner", "party"]
+  },
+  {
+    "id": "new-romantic",
+    "name": "New Romantic",
+    "phylum": "additive",
+    "class": "ornamental",
+    "order": "doll_logic",
+    "summary": "Theatrical, dandyism, and gender fluidity. Heavy narrative drive influenced by historical silhouettes and performative excess.",
+    "era": "1980s",
+    "status": "extinct",
+    "related": ["steampunk", "indie-sleaze", "royalcore"],
+    "origins": {
+      "physical": { "material": 0.9, "environment": 0.2, "technology": 0.3, "biology": 0.6, "function": 0.2 },
+      "systemic": { "social_structure": 0.7, "economic_system": 0.5, "information_system": 0.6 },
+      "cognitive": { "resistance": 0.7, "nostalgia": 0.4, "identity": 0.9, "spirituality": 0.3, "eros": 0.8, "play": 0.9, "escape": 0.6 }
+    },
+    "tags": ["theatrical", "ruffles", "androgynous", "bold", "romantic"]
+  },
+  {
+    "id": "e-girl-boy",
+    "name": "E-Girl / E-Boy",
+    "phylum": "synthetic",
+    "class": "digital",
+    "order": "internet_id",
+    "summary": "A digital-first identity born on TikTok and gaming platforms. Purely systemic and tech-mediated visual culture.",
+    "era": "2019–present",
+    "status": "active",
+    "related": ["cyberpunk", "vaporwave", "y2k-futurism"],
+    "origins": {
+      "physical": { "material": 0.4, "environment": 0.1, "technology": 0.9, "biology": 0.4, "function": 0.1 },
+      "systemic": { "social_structure": 0.7, "economic_system": 0.7, "information_system": 1.0 },
+      "cognitive": { "resistance": 0.3, "nostalgia": 0.3, "identity": 0.9, "spirituality": 0.1, "eros": 0.7, "play": 0.8, "escape": 0.5 }
+    },
+    "tags": ["blush", "chains", "striped", "digital", "platform"]
+  },
+  {
+    "id": "space-age",
+    "name": "Space Age",
+    "phylum": "synthetic",
+    "class": "mechanical",
+    "order": "optimistic_tech",
+    "summary": "Geometric shapes, vinyl, and plastic. A systemic celebration of the space-race technology and the gleaming future.",
+    "era": "1960s",
+    "status": "extinct",
+    "related": ["y2k-futurism", "cyberpunk"],
+    "origins": {
+      "physical": { "material": 0.8, "environment": 0.1, "technology": 1.0, "biology": 0.2, "function": 0.4 },
+      "systemic": { "social_structure": 0.5, "economic_system": 0.8, "information_system": 0.7 },
+      "cognitive": { "resistance": 0.1, "nostalgia": 0.3, "identity": 0.4, "spirituality": 0.2, "eros": 0.2, "play": 0.8, "escape": 0.7 }
+    },
+    "tags": ["white", "geometric", "vinyl", "mod", "futuristic"]
+  },
+  {
+    "id": "royalcore",
+    "name": "Royalcore",
+    "phylum": "additive",
+    "class": "ornamental",
+    "order": "aristocratic",
+    "summary": "Opulence and aristocratic signifiers. A class marker mixed with heavy ornamentation and historical fantasy.",
+    "era": "2020s",
+    "status": "active",
+    "related": ["old-money", "new-romantic", "dark-academia"],
+    "origins": {
+      "physical": { "material": 1.0, "environment": 0.4, "technology": 0.1, "biology": 0.5, "function": 0.2 },
+      "systemic": { "social_structure": 1.0, "economic_system": 0.9, "information_system": 0.6 },
+      "cognitive": { "resistance": 0.1, "nostalgia": 0.8, "identity": 0.9, "spirituality": 0.5, "eros": 0.4, "play": 0.3, "escape": 0.6 }
+    },
+    "tags": ["gold", "velvet", "crown", "ornate", "rich"]
+  }
+]
